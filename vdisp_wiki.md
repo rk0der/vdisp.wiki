@@ -9,4 +9,4 @@ Welcome to the vdisp wiki!
 ### [Under discussion]
 
 - Window(or pane)
-- Outputt string
+- Output string
