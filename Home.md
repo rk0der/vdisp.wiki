@@ -1,6 +1,6 @@
-Welcome to the vdisp wiki!
+# Welcome to the vdisp wiki!
 
-# ToDo
+## ToDo
 ### [WIP]
 
 - Show title when it starts
