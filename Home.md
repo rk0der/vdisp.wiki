@@ -1,12 +1,22 @@
-# Welcome to the vdisp wiki!
+# Welcome to vdisp wiki!
 
-## ToDo
-### [WIP]
-
+## [Latest Info]
+### vdisp v0.2.0 is work in progress!! 
+#### Last modified: *2015/11/22*
+Feature
+  
+- Apply new architecture (show the figure later...)
 - Show title when it starts
-- Render font
+- Put string-sentence
+- Pane
+- Widget
+- Render AA font
 
-### [Under discussion]
+### First version vdisp v0.1.0 is released.
+#### Last modified: *2015/11/20
+Feature
 
-- Window(or pane)
-- Output string
+- Put a character anywhere on the screen by standard-input
+- Original command: (row col char), (/update), (/end)
+
+## [Under discussion]
